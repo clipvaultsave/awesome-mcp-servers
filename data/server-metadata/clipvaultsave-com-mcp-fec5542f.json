@@ -5,7 +5,7 @@
     "issue": 9882,
     "projectUrl": "https://clipvaultsave.com/mcp"
   },
-  "description": "Resolve public video links from 43 platforms into direct media URLs via MCP. Free tier: no login needed, 20 successful resolves/day per IP.",
+  "description": "Resolve public video links from 45 platforms into direct media URLs via MCP. Free tier: no login needed, 20 successful resolves/day per IP.",
   "links": {
     "homepage": "https://clipvaultsave.com/mcp",
     "docs": "https://clipvaultsave.com/api",
